@@ -9,11 +9,12 @@
 }
 
 .site-container {
+  --site-gutter: clamp(1.5rem, 7vw, 10rem);
   width: 100%;
   max-width: 1920px;
   margin-inline: auto;
   padding-block: 0;
-  padding-inline: clamp(1.5rem, 7vw, 10rem);
+  padding-inline: var(--site-gutter);
 }
 
 .skip-link {
