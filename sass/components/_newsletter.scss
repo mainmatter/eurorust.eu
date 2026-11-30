@@ -8,10 +8,6 @@
   margin-block: 0;
   padding-top: 0.75rem;
 
-  .hero + & {
-    margin-top: -2rem;
-  }
-
   + .rustfest {
     margin-top: clamp(3rem, 5vw, 6rem);
   }
@@ -104,6 +100,8 @@
   position: relative;
   grid-column: 3;
   grid-row: 1;
+  margin-inline-end: calc(-1 * var(--site-gutter));
+  overflow: hidden;
 }
 
 .newsletter__shapes {
@@ -123,21 +121,25 @@
 
 .newsletter__art--left {
   grid-column: 1;
+  margin-inline-start: calc(-1 * var(--site-gutter));
+  margin-inline-end: 0;
+
   .newsletter__shapes {
     left: auto;
     right: 0;
   }
 }
 
+@media screen and (max-width: 64rem) {
+  .hero + .newsletter {
+    margin-top: 2rem;
+  }
+}
+
 @media screen and (max-width: 40rem) {
   .newsletter {
     display: block;
-    width: 100vw;
-    margin-inline: calc(50% - 50vw);
-
-    .hero + & {
-      margin-top: 2rem;
-    }
+    margin-inline: calc(-1 * var(--site-gutter));
   }
 
   .newsletter__art {
