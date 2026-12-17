@@ -25,7 +25,7 @@ template = "2025/workshop.html"
           <li class="mb-2">Team – experience</li>
           <li>Ecosystem
             <ul>
-              <li>Statistics - interest in rust & AI</li>
+              <li>Statistics - interest in Rust & AI</li>
               <li>Motivating for edge AI</li>
               <li>Workshop overview</li>
             </ul>
