@@ -11,5 +11,5 @@ title = "Speaker: Pierre-Emmanuel Patry"
   mastodon = ""
   image = "/2026/images/talks/pierre-emmanuel-patry.webp"
   twitter = ""
-  bio = "<p>Toolchain engineer at Embecosm and lecturer at EPITA, Pierre-Emmanuel has been involved with GCC for three years. His work mostly revolves around the rust frontend and the RISCV backend.</p>"
+  bio = "<p>Toolchain engineer at Embecosm and lecturer at EPITA, Pierre-Emmanuel has been involved with GCC for three years. His work mostly revolves around the Rust frontend and the RISCV backend.</p>"
 +++
